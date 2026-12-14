@@ -19,8 +19,8 @@ kitty sets `KITTY_OS` to `linux`, `macos` or `bsd`, and relative includes resolv
 including file. So:
 
 - `linux.conf`: the Omarchy config.
-- `macos.conf` plus `current-theme.conf` (the grape theme): the work laptop's config. Its
-  settings are exactly the ones the old single-file macOS config had; the archived original is
+- `macos.conf` plus `current-theme.conf` (the grape theme): the work laptop's config. It
+  started as the settings from the old single-file macOS config; the archived original is
   at the `archive/macos` tag (the full commented default file, `07ad0e1`).
 
 Put a setting in `kitty.conf` only when both machines should get it, and say so in the PR. When
